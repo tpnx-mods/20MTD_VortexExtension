@@ -1,8 +1,8 @@
 # 20MTD_VortexExtension
 
-![20MTD_VortexExtension](https://raw.githubusercontent.com/tpnx/20MTD_VortexExtension/main/docs/banner.jpg)
+![20MTD_VortexExtension](https://raw.githubusercontent.com/tpnx-mods/20MTD_VortexExtension/main/docs/banner.jpg)
 
-**[Download on Nexus Mods](https://www.nexusmods.com/site/mods/2702)** · [GitHub releases](https://github.com/tpnx/20MTD_VortexExtension/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
+**[Download on Nexus Mods](https://www.nexusmods.com/site/mods/2702)** · [GitHub releases](https://github.com/tpnx-mods/20MTD_VortexExtension/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
 
 [Vortex](https://www.nexusmods.com/about/vortex/) support for **20 Minutes Till Dawn**: Vortex finds the game, installs BepInEx and manages your mods.
 
@@ -28,7 +28,7 @@ In Vortex, open **Extensions**, click **Find more**, search for "20 Minutes Till
 
 ### Manual
 
-Download `20MTD_VortexExtension-<version>.zip` from the [latest release](https://github.com/tpnx/20MTD_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex afterwards.
+Download `20MTD_VortexExtension-<version>.zip` from the [latest release](https://github.com/tpnx-mods/20MTD_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex afterwards.
 
 ## How it works
 
